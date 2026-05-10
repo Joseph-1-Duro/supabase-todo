@@ -1,0 +1,119 @@
+html {
+  font-size: 100%;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+input, button {
+  font: inherit;
+  cursor: pointer;
+}
+
+h1, h2, h3 {
+  line-height: 1.1;
+}
+
+body {
+  font-family: "Google Sans Flex", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "GRAD" 0,
+    "ROND" 0;
+  line-height: 1.5;
+  background-color: hsl(0, 0%, 97%);
+  color: hsl(0, 0%, 10%);
+}
+
+.home-page {
+  min-height: 100dvh;
+}
+
+.header {
+  padding: 3rem 0;
+}
+
+.header h1, .header p {
+  text-align: center;
+}
+
+.header p {
+  opacity: 0.75;
+}
+
+.form-container {
+  width: min(600px, 100% - 4rem);
+  margin-inline: auto;
+  margin-bottom: 1rem;
+}
+
+.form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.form input, .form textarea, .form button, .select {
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  border: 1px solid hsl(0, 0%, 85%);
+  background-color: white;
+  appearance: none;
+
+  &:hover {
+    border: 1px solid hsl(0, 0%, 10%);
+  }
+}
+
+.tasks-container {
+  width: min(600px, 100% - 4rem);
+  margin-inline: auto;
+}
+
+.tasks-container h4 {
+  text-align: center;
+}
+
+.task-el {
+  background-color: peachpuff;
+  padding: 0.25rem;
+  border-radius: 0.25rem;
+  margin-bottom: 1rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.google-btn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: white;
+  border: 1px solid hsl(0, 0%, 85%);
+  padding: 0.75rem;
+  border-radius: 0.25rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: hsl(0, 0%, 98%);
+    border: 1px solid hsl(0, 0%, 10%);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
